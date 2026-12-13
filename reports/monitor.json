@@ -1,0 +1,83 @@
+{
+  "psi": {
+    "user_tx_count": 0.1339,
+    "amount_log": 0.03,
+    "tx_count_10m": 0.0208,
+    "new_category_for_user": 0.009,
+    "amount_sum_1h": 0.003,
+    "secs_since_prev": 0.0008,
+    "amount_vs_user_median": 0.0007,
+    "hour": 0.0003,
+    "tx_count_1h": 0.0002,
+    "is_night": 0.0001,
+    "is_foreign": 0.0001,
+    "new_country_for_user": 0.0001,
+    "risky_category": 0.0
+  },
+  "drifted": {},
+  "retrain": true,
+  "threshold": 0.2,
+  "champion_on_new_period": {
+    "pr_auc": 0.3229,
+    "roc_auc": 0.9452,
+    "threshold": 0.323,
+    "precision": 0.4756,
+    "recall": 0.1489,
+    "alerts_per_1k": 3.85
+  },
+  "new_period_fraud_patterns": {
+    "card_testing": 2342,
+    "account_takeover": 1324
+  },
+  "performance_decay": true,
+  "top_psi": {
+    "user_tx_count": 0.1339,
+    "amount_log": 0.03,
+    "tx_count_10m": 0.0208,
+    "new_category_for_user": 0.009
+  },
+  "retrain_result": {
+    "run_id": "932dbf4beee44c48b4c0af152450ea72",
+    "version": 2,
+    "promoted": true,
+    "challenger": {
+      "pr_auc": 0.8879,
+      "roc_auc": 0.9919,
+      "threshold": 0.154,
+      "precision": 0.6418,
+      "recall": 0.8498,
+      "alerts_per_1k": 16.99
+    },
+    "champion_before": {
+      "pr_auc": 0.301,
+      "roc_auc": 0.9461,
+      "threshold": 0.323,
+      "precision": 0.4484,
+      "recall": 0.11,
+      "alerts_per_1k": 3.15
+    },
+    "baseline_logreg": {
+      "pr_auc": 0.6295,
+      "roc_auc": 0.975,
+      "threshold": 0.9968,
+      "precision": 0.6516,
+      "recall": 0.5424,
+      "alerts_per_1k": 10.68
+    },
+    "top_features": {
+      "tx_count_1h": 0.3576,
+      "tx_count_10m": 0.1401,
+      "new_country_for_user": 0.087,
+      "is_foreign": 0.0847,
+      "risky_category": 0.076
+    }
+  },
+  "old_model_on_new_test": {
+    "pr_auc": 0.301,
+    "roc_auc": 0.9461,
+    "threshold": 0.323,
+    "precision": 0.4484,
+    "recall": 0.11,
+    "alerts_per_1k": 3.15
+  }
+}

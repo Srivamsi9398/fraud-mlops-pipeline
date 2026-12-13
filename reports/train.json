@@ -1,0 +1,29 @@
+{
+  "run_id": "b2c979723c4e492db75bcf4623dd2bae",
+  "version": 1,
+  "promoted": true,
+  "challenger": {
+    "pr_auc": 0.4785,
+    "roc_auc": 0.9772,
+    "threshold": 0.323,
+    "precision": 0.6027,
+    "recall": 0.3444,
+    "alerts_per_1k": 2.52
+  },
+  "champion_before": null,
+  "baseline_logreg": {
+    "pr_auc": 0.2139,
+    "roc_auc": 0.9707,
+    "threshold": 0.9615,
+    "precision": 0.2036,
+    "recall": 0.5204,
+    "alerts_per_1k": 11.26
+  },
+  "top_features": {
+    "amount_sum_1h": 0.2611,
+    "tx_count_1h": 0.1832,
+    "is_foreign": 0.1384,
+    "new_country_for_user": 0.0861,
+    "amount_vs_user_median": 0.0638
+  }
+}
